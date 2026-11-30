@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04050a"/>
+      <stop offset="1" stop-color="#0b0d16"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffe9b8"/>
+      <stop offset="0.55" stop-color="#e8c57c"/>
+      <stop offset="1" stop-color="#9c7226"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#e8c57c" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.82" cy="0.05" r="0.95">
+      <stop offset="0" stop-color="#e8c57c" stop-opacity="0.20"/>
+      <stop offset="0.5" stop-color="#e8c57c" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#e8c57c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.05" cy="1" r="0.8">
+      <stop offset="0" stop-color="#a8bbff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#a8bbff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <rect width="1200" height="300" fill="url(#glow2)"/>
+
+  <g transform="translate(985,150)" fill="none" stroke="#e8c57c">
+    <circle r="112" stroke-opacity="0.34"/>
+    <circle r="90" stroke-opacity="0.16" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="62" stroke-opacity="0.09"/>
+    <line x1="-112" y1="0" x2="112" y2="0" stroke-opacity="0.14"/>
+    <line x1="0" y1="-112" x2="0" y2="112" stroke-opacity="0.14"/>
+    <line x1="0" y1="0" x2="112" y2="0" stroke="#ffe9b8" stroke-width="1.4" stroke-opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+    </line>
+    <circle r="4.5" fill="#e8c57c" stroke="none"/>
+    <circle r="4.5" fill="none" stroke="#e8c57c" stroke-opacity="0.6">
+      <animate attributeName="r" values="4.5;16;4.5" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.6;0;0.6" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="64" y="112" font-family="Georgia,'Songti SC','SimSun',serif" font-size="66" font-weight="bold"
+        fill="url(#gold)" letter-spacing="8">艾力</text>
+  <text x="68" y="152" font-family="ui-monospace,Consolas,'Cascadia Mono',monospace" font-size="15"
+        fill="#8b8779" letter-spacing="9">ELRRRR / AI ENGINEER</text>
+  <text x="68" y="206" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif"
+        font-size="17" fill="#c3bfb2">大模型应用工程：RAG 检索、Agent 编排、LLMOps</text>
+  <line x1="68" y1="236" x2="392" y2="236" stroke="url(#gold)" stroke-opacity="0.55"/>
+  <text x="68" y="266" font-family="ui-monospace,Consolas,'Cascadia Mono',monospace" font-size="12"
+        fill="#5d5a52" letter-spacing="4">入口分流 / 主链 / 闭环 / 后台供给</text>
+</svg>
